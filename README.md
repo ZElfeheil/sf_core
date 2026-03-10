@@ -49,4 +49,4 @@ This engine is built to ingest and process the MAN TruckScenes dataset. Ensure y
 
 ## License
 
-*(Add your license details here)*
+This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
